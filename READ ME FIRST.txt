@@ -1,0 +1,25 @@
+DOCUMENT Q&A FOR WINDOWS
+
+FIRST TIME
+1. Double-click Document-QA-Setup.exe and follow the steps.
+   (If Windows warns about an unknown publisher, choose More info > Run anyway.)
+2. Go to https://ollama.com/download, download Ollama for Windows, and install it.
+3. Open Document Q&A from the Start menu. Keep the small black window open.
+4. In the sidebar, click "Download AI models" once. It downloads about 4 GB.
+5. Choose your PDF, Word (.docx), or PowerPoint (.pptx) files, up to 500 MB
+   each, and click "Add to library". Big books take a few minutes.
+
+EVERY DAY
+Open Document Q&A from the Start menu. Your files are still there.
+- Ask: type a question and click Ask. Open "Sources" to see the pages.
+- Compare: pick 2 or more files and say what to compare.
+- Summarize: pick a file and choose the whole file, a chapter, or pages.
+Close the black window when you're done.
+
+PRIVACY
+With "This PC (Ollama)" selected, nothing leaves your computer.
+If you choose "Groq (online)", the app sends your question and short excerpts
+to Groq, but only from files you mark "May be sent to Groq" in the Library tab.
+Only mark files you are allowed to share.
+
+AI answers can be wrong. Always check the cited pages.

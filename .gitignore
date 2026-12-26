@@ -1,0 +1,12 @@
+.venv/
+.venv-installer/
+build/
+dist/
+__pycache__/
+*.pyc
+*.sqlite3*
+*.zip
+*.log
+winget.exe
+.vscode/
+.idea/
